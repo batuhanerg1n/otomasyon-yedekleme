@@ -1,0 +1,10 @@
+chrome-data/
+*.zip
+log.txt
+kullaniciEposta.txt
+numaralar.txt
+otomatikmsjla.txt
+adminnumara.txt
+__pycache__/
+*.pyc
+.env
